@@ -25,3 +25,7 @@ sudo ufw allow 6566/tcp
 sudo modprobe nf_conntrack_sane
 
 and if it then works, add nf_conntrack_sane to /etc/modules
+
+
+From:
+https://superuser.com/questions/1043092/sane-scanning-scanbd-buttons-and-service-permissions
